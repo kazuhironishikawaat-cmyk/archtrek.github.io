@@ -42,16 +42,7 @@
         .logo .A { color: #011993; }
         .logo .T { color: #941751; }
 
-        .contact {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: baseline;
-            gap: 0 5px;
-            min-width: 0;
-            font-size: 16px;
-            font-weight: 600;
-            color: #666;
-        }
+        .contact { min-width: 0; }
 
         .contact a {
             color: #555;
@@ -105,9 +96,9 @@
             main { padding: 30px 16px 60px; }
         }
         .logo { text-decoration: none; color: #444; }
-        .header-actions { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 6px; margin-left: auto; max-width: 100%; }
-        .languages { display: flex; align-items: center; gap: 10px; font-size: 14px; white-space: nowrap; }
-        .language-label { color: #666; }
+        .header-actions { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; gap: 6px 18px; margin-left: auto; max-width: 100%; font-size: 14px; line-height: 1.5; }
+        .languages { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+        .header-label { color: #666; font-weight: 400; white-space: nowrap; }
         .languages a, footer a { color: #555; text-underline-offset: 3px; }
         .languages a:hover, footer a:hover { color: #011993; }
         .languages [aria-current="page"] { color: #333; font-weight: 600; }
@@ -121,9 +112,8 @@
         .policy .effective-date { margin-top: 30px; color: #666; font-size: 14px; }
         @media (max-width: 600px) {
             header { flex-wrap: wrap; column-gap: 14px; row-gap: 10px; padding: 16px; }
-            .header-actions { gap: 6px 14px; }
-            .contact { font-size: 14px; }
-            .languages { gap: 7px; font-size: 13px; }
+            .header-actions { gap: 6px 14px; font-size: 13px; }
+            .languages { gap: 7px; }
             .policy h2 { font-size: 17px; }
         }
     </style>
@@ -135,8 +125,10 @@
         <span class="A">A</span>rch<span class="T">T</span>rek
     </a>
     <div class="header-actions">
-        <div class="contact"><span>Contact:</span><a href="mailto:info@archtrek.co.jp">info@archtrek.co.jp</a></div>
-        <nav class="languages" aria-label="Language selection"><span lang="en" class="language-label">Language:</span><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">|</span><span lang="en" aria-current="page">English</span></nav>
+        <span class="header-label">Contact</span>
+        <div class="contact"><a href="mailto:info@archtrek.co.jp">info@archtrek.co.jp</a></div>
+        <span lang="en" class="header-label">Language</span>
+        <nav class="languages" aria-label="Language selection"><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">|</span><span lang="en" aria-current="page">English</span></nav>
     </div>
 </header>
 
