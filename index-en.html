@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArchTrek Inc.</title>
+    <link rel="canonical" href="https://www.archtrek.co.jp/index-en.html">
+    <link rel="alternate" hreflang="ja" href="https://www.archtrek.co.jp/">
+    <link rel="alternate" hreflang="en" href="https://www.archtrek.co.jp/index-en.html">
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: #444;  /* 本文色 */
+            background: #fafafa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-family: Verdana, sans-serif;
+            font-size: 30px;
+            font-weight: bold;
+            font-style: italic;
+            letter-spacing: -0.09em;
+            display: flex;
+            align-items: center;
+        }
+        .logo .A { color: #011993; }
+        .logo .T { color: #941751; }
+
+        .contact a {
+            font-size: 16px;
+            text-decoration: none;
+            color: #666;   /* お問い合わせ */
+            font-weight: 600;
+        }
+
+        .contact a:hover {
+            color: #222;   /* お問い合わせ ホバー時 */
+        }
+
+        main {
+            flex: 1;
+            max-width: 880px;
+            padding: 40px 20px 80px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        p {
+            margin-bottom: 22px;
+            font-size: 17px;
+        }
+
+        .final-contact {
+            margin-top: 70px;
+            font-size: 16px;
+            color: #444;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px 0;
+            font-size: 14px;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+            background: #fff;
+        }
+
+        @media (max-width: 600px) {
+            .logo { font-size: 26px; }
+            main { padding: 30px 16px 60px; }
+        }
+        .logo { text-decoration: none; color: #444; }
+        .header-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px 24px; }
+        .languages { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+        .languages a, footer a { color: #555; text-underline-offset: 3px; }
+        .languages a:hover, footer a:hover { color: #011993; }
+        .languages [aria-current="page"] { color: #333; font-weight: 600; }
+        a:focus-visible { outline: 2px solid #011993; outline-offset: 4px; }
+        footer .footer-links { margin-bottom: 6px; }
+        .policy { width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+        .policy h2 { margin: 30px 0 10px; font-size: 18px; font-weight: 600; color: #333; }
+        .policy ul { padding-left: 1.55em; font-size: 17px; }
+        .policy li { margin-bottom: 5px; }
+        .policy a { color: #011993; text-underline-offset: 3px; }
+        .policy .effective-date { margin-top: 30px; color: #666; font-size: 14px; }
+        @media (max-width: 600px) {
+            header { flex-wrap: wrap; column-gap: 14px; row-gap: 10px; padding: 16px; }
+            .header-actions { gap: 6px 14px; }
+            .contact a { font-size: 14px; }
+            .languages { gap: 7px; font-size: 13px; }
+            .policy h2 { font-size: 17px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index-en.html" aria-label="ArchTrek Inc. Home">
+        <span class="A">A</span>rch<span class="T">T</span>rek
+    </a>
+    <div class="header-actions">
+        <div class="contact"><a href="mailto:info@archtrek.co.jp">Contact</a></div>
+        <nav class="languages" aria-label="Language selection"><a href="index.html" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">|</span><span lang="en" aria-current="page">English</span></nav>
+    </div>
+</header>
+
+<main>
+    <h1>Preserving Technology, Creating the Future</h1>
+
+    <p>
+        ArchTrek Inc. is an engineering company with expertise in both software and hardware,
+        addressing a wide range of development needs.
+    </p>
+
+    <p>
+        From analyzing and modifying legacy equipment whose original specifications are no longer available,
+        and modernizing legacy systems, to building practical systems using on-premises PC environments,
+        microcontroller control, and firmware development, we help preserve essential technology
+        and deliver engineering solutions that meet real-world needs.
+    </p>
+
+    <p>
+        We also respond to evolving technologies, including data infrastructure, cloud integration,
+        AI, and automation tools.
+    </p>
+
+    <p>
+        In the medical field, our capabilities include DICOM and other standards, medical image processing,
+        and the development of Software as a Medical Device (SaMD) requiring rigorous quality management.
+    </p>
+
+    <p>
+        Through every phase and challenge, we provide dependable solutions backed by experience.
+    </p>
+
+    <p class="final-contact">
+        We welcome consultations, project inquiries, and other questions.<br>
+        Please contact us by email using the Contact link above.
+    </p>
+</main>
+
+<footer>
+    <div class="footer-links"><a href="privacy-en.html">Privacy Policy</a></div>
+    © 2025–2026 ArchTrek Inc. All rights reserved.
+</footer>
+
+</body>
+</html>

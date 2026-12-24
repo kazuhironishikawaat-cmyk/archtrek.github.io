@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ArchTrek Inc.</title>
+    <link rel="canonical" href="https://www.archtrek.co.jp/">
+    <link rel="alternate" hreflang="ja" href="https://www.archtrek.co.jp/">
+    <link rel="alternate" hreflang="en" href="https://www.archtrek.co.jp/index-en.html">
     <style>
         body {
             margin: 0;
@@ -89,17 +92,38 @@
             .logo { font-size: 26px; }
             main { padding: 30px 16px 60px; }
         }
+        .logo { text-decoration: none; color: #444; }
+        .header-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px 24px; }
+        .languages { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+        .languages a, footer a { color: #555; text-underline-offset: 3px; }
+        .languages a:hover, footer a:hover { color: #011993; }
+        .languages [aria-current="page"] { color: #333; font-weight: 600; }
+        a:focus-visible { outline: 2px solid #011993; outline-offset: 4px; }
+        footer .footer-links { margin-bottom: 6px; }
+        .policy { width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+        .policy h2 { margin: 30px 0 10px; font-size: 18px; font-weight: 600; color: #333; }
+        .policy ul { padding-left: 1.55em; font-size: 17px; }
+        .policy li { margin-bottom: 5px; }
+        .policy a { color: #011993; text-underline-offset: 3px; }
+        .policy .effective-date { margin-top: 30px; color: #666; font-size: 14px; }
+        @media (max-width: 600px) {
+            header { flex-wrap: wrap; column-gap: 14px; row-gap: 10px; padding: 16px; }
+            .header-actions { gap: 6px 14px; }
+            .contact a { font-size: 14px; }
+            .languages { gap: 7px; font-size: 13px; }
+            .policy h2 { font-size: 17px; }
+        }
     </style>
 </head>
 <body>
 
 <header>
-    <div class="logo">
+    <a class="logo" href="index.html" aria-label="ArchTrek Inc. ホーム">
         <span class="A">A</span>rch<span class="T">T</span>rek
-    </div>
-
-    <div class="contact">
-        <a href="mailto:info@archtrek.co.jp">お問い合わせ</a>
+    </a>
+    <div class="header-actions">
+        <div class="contact"><a href="mailto:info@archtrek.co.jp">お問い合わせ</a></div>
+        <nav class="languages" aria-label="言語切り替え"><span lang="ja" aria-current="page">日本語</span><span aria-hidden="true">|</span><a href="index-en.html" lang="en" hreflang="en">English</a></nav>
     </div>
 </header>
 
@@ -137,11 +161,11 @@
         ■ ご相談やご依頼、各種お問い合わせにつきましては随時承っております。<br>
         ■ 右上の「お問い合わせ」より、メールにてご連絡いただけますと幸いです。
     </p>
-
 </main>
 
 <footer>
-    © 2025 ArchTrek Inc. All rights reserved.
+    <div class="footer-links"><a href="privacy.html">プライバシーポリシー</a></div>
+    © 2025–2026 ArchTrek Inc. All rights reserved.
 </footer>
 
 </body>
