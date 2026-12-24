@@ -20,9 +20,12 @@
         }
 
         header {
-            display: flex;
-            justify-content: space-between;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
             align-items: center;
+            column-gap: 16px;
+            font-size: 14px;
+            line-height: 1.5;
             padding: 20px 30px;
             background: #fff;
             border-bottom: 1px solid #eee;
@@ -42,7 +45,7 @@
         .logo .A { color: #011993; }
         .logo .T { color: #941751; }
 
-        .contact { min-width: 0; }
+        .contact { display: flex; align-items: baseline; justify-content: flex-end; justify-self: end; gap: 8px; min-width: 0; }
 
         .contact a {
             color: #555;
@@ -95,9 +98,8 @@
             .logo { font-size: 26px; }
             main { padding: 30px 16px 60px; }
         }
-        .logo { text-decoration: none; color: #444; }
-        .header-actions { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; gap: 6px 18px; margin-left: auto; max-width: 100%; font-size: 14px; line-height: 1.5; }
-        .languages { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+        .logo { text-decoration: none; color: #444; justify-self: start; }
+        .languages { display: flex; align-items: baseline; justify-self: center; gap: 8px; white-space: nowrap; }
         .header-label { color: #666; font-weight: 400; white-space: nowrap; }
         .languages a, footer a { color: #555; text-underline-offset: 3px; }
         .languages a:hover, footer a:hover { color: #011993; }
@@ -110,10 +112,16 @@
         .policy li { margin-bottom: 5px; }
         .policy a { color: #011993; text-underline-offset: 3px; }
         .policy .effective-date { margin-top: 30px; color: #666; font-size: 14px; }
+        @media (max-width: 780px) {
+            header { grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; row-gap: 12px; padding: 16px; font-size: 13px; }
+            .languages { justify-self: end; gap: 7px; }
+            .contact { grid-column: 1 / -1; flex-wrap: wrap; max-width: 100%; }
+        }
+        @media (max-width: 360px) {
+            header { grid-template-columns: minmax(0, 1fr); }
+            .languages, .contact { justify-self: center; justify-content: center; }
+        }
         @media (max-width: 600px) {
-            header { flex-wrap: wrap; column-gap: 14px; row-gap: 10px; padding: 16px; }
-            .header-actions { gap: 6px 14px; font-size: 13px; }
-            .languages { gap: 7px; }
             .policy h2 { font-size: 17px; }
         }
     </style>
@@ -124,12 +132,8 @@
     <a class="logo" href="index-en.html" aria-label="ArchTrek Inc. Home">
         <span class="A">A</span>rch<span class="T">T</span>rek
     </a>
-    <div class="header-actions">
-        <span class="header-label">Contact</span>
-        <div class="contact"><a href="mailto:info@archtrek.co.jp">info@archtrek.co.jp</a></div>
-        <span lang="en" class="header-label">Language</span>
-        <nav class="languages" aria-label="Language selection"><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">|</span><span lang="en" aria-current="page">English</span></nav>
-    </div>
+    <nav class="languages" aria-label="Language selection"><span lang="en" class="header-label">Language</span><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><span aria-hidden="true">|</span><span lang="en" aria-current="page">English</span></nav>
+    <div class="contact"><span class="header-label">Contact</span><a href="mailto:info@archtrek.co.jp">info@archtrek.co.jp</a></div>
 </header>
 
 <main class="policy">
